@@ -36,10 +36,18 @@ Windows, join it from the iPhone, then press Stop and Start.
 Delete the desktop shortcut and `%LOCALAPPDATA%\PhoneStage`, uninstall MSYS2 in
 Windows Settings, and remove the "PhoneStage" rule in Windows Firewall.
 
+## Credit
+
+The `airplay-receiver` folder is a copy of [UxPlay](https://github.com/FDH2/UxPlay) 1.74,
+by F. Duncanh and contributors, which is based on RPiPlay by Florian Draschbacher.
+It connects to the iPhone and shows its picture and sound. One line of code is changed,
+in `airplay-receiver/uxplay.cpp`, so that log messages are sent immediately.
+
+PhoneStage adds the Windows app, the interface, the window controls and the installer.
+
 ## Licence
 
-GPL v3 (see `LICENSE`), the same as UxPlay. If you share PhoneStage, include
-the source code and keep the credit to UxPlay. The only change to UxPlay is one
-line in `UxPlay/uxplay.cpp` that sends log messages immediately.
+GPL v3 (see `LICENSE`), the same as UxPlay. If you share PhoneStage, include the source
+code and keep the credit above.
 
 Not affiliated with or endorsed by Apple, Discord, Moonton, Spotify or Duolingo.

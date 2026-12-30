@@ -5,6 +5,8 @@
  * UxPlay - An open-souce AirPlay mirroring server.
  * Modifications Copyright (C) 2021-23 F. Duncanh
  *
+ * Changed for PhoneStage on 29 December 2026: main() turns off stdout buffering.
+ *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation; either version 3 of the License, or

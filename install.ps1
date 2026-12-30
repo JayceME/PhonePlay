@@ -8,8 +8,8 @@ $app   = Join-Path $env:LOCALAPPDATA 'PhoneStage'
 
 function Step($text) { Write-Host "`n== $text" -ForegroundColor Green }
 
-if (-not (Test-Path "$here\UxPlay\uxplay.cpp")) {
-    throw 'The UxPlay folder is missing. Extract the whole zip first, then run install.bat.'
+if (-not (Test-Path "$here\airplay-receiver\uxplay.cpp")) {
+    throw 'The airplay-receiver folder is missing. Extract the whole zip first, then run install.bat.'
 }
 
 Step '1/5 MSYS2 (the free build tools UxPlay needs)'
@@ -31,7 +31,7 @@ Step '3/5 Downloading parts and building UxPlay (the slow bit)'
 $src = "$msys\usr\src\phonestage"
 if (Test-Path $src) { Remove-Item $src -Recurse -Force }
 New-Item $src -ItemType Directory -Force | Out-Null
-Copy-Item "$here\UxPlay" "$src\UxPlay" -Recurse
+Copy-Item "$here\airplay-receiver" "$src\airplay-receiver" -Recurse
 Copy-Item "$here\build.sh" "$src\build.sh"
 & $bash -lc 'bash /usr/src/phonestage/build.sh'
 if ($LASTEXITCODE -ne 0) { throw 'The build failed. Copy the red or last few lines above and open an issue on the project page.' }

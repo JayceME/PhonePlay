@@ -15,7 +15,7 @@ for try in 1 2 3 4 5; do
   echo "Download problem. Trying again ($try of 4)..."
   sleep 5
 done
-src=/usr/src/phonestage/UxPlay
+src=/usr/src/phonestage/airplay-receiver
 cmake -S "$src" -B "$src/build" -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build "$src/build"
 install -m755 "$src/build/uxplay.exe" /ucrt64/bin/uxplay.exe
