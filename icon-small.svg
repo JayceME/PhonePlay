@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Same face for 16 to 32 px, where the stand and smile would blur. -->
+  <rect width="32" height="32" rx="7" fill="#b79cff"/><rect x="3" y="5" width="26" height="22" rx="4" fill="#160b2e"/>
+  <rect x="9" y="10" width="5" height="12" rx="2.500" fill="#ffd84d"/><rect x="18" y="10" width="5" height="12" rx="2.500" fill="#ffd84d"/>
+</svg>

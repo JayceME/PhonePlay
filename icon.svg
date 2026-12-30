@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- The monitor face from ui.html on the page's lavender. -->
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6d49d8"/><stop offset="1" stop-color="#3b2191"/></linearGradient></defs>
+  <rect width="256" height="256" rx="58" fill="#b79cff"/>
+  <path d="M112 178h32l8 32h-48z" fill="#3b2191"/><rect x="82" y="204" width="92" height="14" rx="7" fill="#5a38c4"/>
+  <rect x="28" y="42" width="200" height="144" rx="26" fill="url(#g)"/>
+  <rect x="42" y="56" width="172" height="116" rx="15" fill="#160b2e"/>
+  <rect x="83" y="80" width="26" height="40" rx="13" fill="#ffd84d"/><rect x="147" y="80" width="26" height="40" rx="13" fill="#ffd84d"/>
+  <path d="M112 136q16 14 32 0" stroke="#ffd84d" stroke-width="8" stroke-linecap="round" fill="none"/>
+</svg>
